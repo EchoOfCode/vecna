@@ -1,0 +1,9 @@
+torch
+transformers
+rembg
+pillow
+numpy
+trimesh
+scipy
+einops
+omegaconf

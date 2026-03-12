@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# TripoSR specific (if any downloaded weights)
+TripoSR/weights/
+*.ckpt
+*.pt
+*.pth
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Program data
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+processed/*
+!processed/.gitkeep
